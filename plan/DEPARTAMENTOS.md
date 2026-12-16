@@ -33,7 +33,7 @@ futuro (no se vende todavía).
 | 21 | CALIDAD | Auditoría de procesos, listas de chequeo, documentación ISO | Media | Auditor certificado | Después |
 | 22 | GERENCIA / DIRECCIÓN | Informes ejecutivos, análisis, preparación de juntas | Baja | **Decide el dueño**; la oficina no reemplaza al gerente, le trabaja | — |
 
-**En resumen:** hoy la oficina cubre 10 de los 22 departamentos (del 1 al 7, el 9, el 10 y reportes del 7); los
+**En resumen:** hoy la oficina cubre 9 de los 22 departamentos (del 1 al 7, el 9 y el 10; el 6 y el 7 en parte); los
 demás son la hoja de ruta para crecer. Ningún departamento de la lista «Después» se vende como reemplazo hasta que
 funcione.
 
