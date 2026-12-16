@@ -18,6 +18,16 @@ cinteligroup.com (React + Vite + Tailwind, scroll animado, videos hechos con IA)
 Asistentes de IA que hacen el trabajo de atención, ventas, redes, diseño, desarrollo web, pauta y video.
 Panel web + app + WhatsApp. El cliente aprueba lo importante. Complementos: oficina en pixel art, ciberseguridad.
 Producto de entrada: **Recepción 24/7** (WhatsApp + web + seguimiento de clientes).
+Agentes de contenido: estratega, **director de guiones** (ganchos, guion por escena, texto de voz, instrucciones
+de imagen y subtítulos), productor de video, voz, editor, revisor de marca, publicador y analista.
+
+## Marketing propio (detalle en `plan/MARKETING-PROPIO.md`)
+Somos nuestro primer cliente: los agentes hacen nuestro contenido y anuncios, y los anuncios llevan a WhatsApp,
+donde contesta nuestra Recepción 24/7. Holo (13-ene, 1 mes) y SaleADS (1-feb, 1 mes) se pagan para investigar
+competencia, aprender sus reglas de pauta y copiar la idea de cada función (no su código, textos ni marca; leer
+antes sus términos). Un video diario en Instagram/TikTok/Shorts desde el 18-ene; inglés desde el 8-mar.
+Meta Ads: CO USD 10 + ES 15/día desde el 8-feb; + EE. UU. 30/día desde el 1-mar. TikTok Ads solo si el orgánico
+funciona (mínimo ≈ USD 1.500/mes). Presupuesto ene–mar: recomendado ≈ USD 2.500, mínimo ≈ USD 1.450.
 
 ## Reglas que no se negocian
 1. Anthropic: para productos se usan claves de API bajo Términos Comerciales; nunca suscripciones Pro/Max
@@ -67,8 +77,10 @@ mensajes de WhatsApp a Meta y su pauta.
   Ryzen AI 9 HX 375, 32 GB, 1 TB+), SAS (COP 0,2–1,4 M), dominios (USD 100–200/año), Apple Developer (99/año),
   Google Play (25), un mes de Holo y SaleADS (80–110), marca y abogado (por cotizar).
 - Gasto fijo: USD 580–1.025 al mes (Claude Max 200, API para demos 100–200, GPU 50–150, contador 30–140,
-  Fish Audio 15–100, Higgsfield 49–59, servidores 20–60, Workspace 30, dominios 25, Claude Pro 20,
+  Fish Audio 15–100, Higgsfield 49–59 (desde el 18-ene), servidores 20–60, Workspace 30, dominios 25, Claude Pro 20,
   Google AI Pro 20, ChatGPT Plus 0–20).
+- Marketing propio ene–mar: ≈ USD 2.500 (recomendado) o 1.450 (mínimo); la mayor parte es pauta en Meta.
+  Fondo de arranque sugerido: USD 7.000–9.000.
 
 ## Mercados y metas del año 1
 Colombia y España primero; EE. UU. y Canadá desde el mes 3; Dubái después.
@@ -78,7 +90,7 @@ Meta al mes 12: 15 clientes (~USD 72.000/mes recurrentes). Conservador: 7 client
 1. S1–2: sociedad, cuentas, nombre, dominio, web propia.
 2. S2–4: Recepción 24/7. Semana 4: empezar a vender y primer piloto.
 3. S5–8: oficina completa (panel, app, desarrollo, diseño).
-4. S8–10: anuncios, video, voz y redes.
+4. S8–10: anuncios, video, voz y redes para clientes (los nuestros ya corren desde la S5).
 5. S10–11: pixel art, ciberseguridad, inglés y español.
 6. S12: lanzamiento internacional.
 El calendario día a día está en `plan/GUIA-PASO-A-PASO.pdf`.
@@ -92,5 +104,8 @@ No usar: OmniRoute (modelos gratuitos de terceros) ni system_prompts_leaks.
 ## Preguntas abiertas
 - ¿Anthropic permite incluir el consumo en nuestra tarifa con algún acuerdo?
 - Tarifas exactas de WhatsApp por país (Meta cambió las de servicio en oct-2026).
+- Precio de SaleADS y si los términos de Holo y SaleADS prohíben usarlos para crear un producto competidor.
+- Costo real por demo agendada en Colombia y España (se mide en febrero).
+- Auditoría de la API de publicación de TikTok y revisión de la app de Meta.
 - Disponibilidad de marca y dominio para el nombre final.
 - Cómo cobrar a clientes del exterior desde una SAS colombiana (Wise, pasarelas locales) hasta tener LLC + Stripe.
