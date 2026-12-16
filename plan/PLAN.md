@@ -33,6 +33,12 @@ Producto de entrada: **Recepción 24/7** (WhatsApp + web + seguimiento de client
 Agentes de contenido: estratega, **director de guiones** (ganchos, guion por escena, texto de voz, instrucciones
 de imagen y subtítulos), productor de video, voz, editor, revisor de marca, publicador y analista.
 
+## Qué puestos reemplaza (detalle en `plan/DEPARTAMENTOS.md`)
+Casi del todo: atención, community manager, contenido, diseño, web, pauta, video corto y SEO. En buena parte:
+prospección (no el cierre de ventas grandes), asistente administrativo y reportes. Futuro (no se vende todavía):
+auxiliar contable (el contador público sigue firmando), tesorería, TI básico, apoyo de RR. HH. y legal.
+Regla: solo se vende como reemplazo lo que ya funciona.
+
 ## Clientes cero: los primeros usuarios somos nosotros
 Antes de vender, la oficina trabaja para negocios reales de los socios. Son plantillas (módulos) del plan Pro que
 luego se venden a clientes del mismo tipo; no son productos aparte.

@@ -23,3 +23,5 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
 - Decisión de Jeffrey: la oficina va sobre la API directa de Anthropic; cada cliente conecta su clave y gasta sus
   tokens. Nuevo `plan/SKILLS.md` con el catálogo de skills por agente (estrellas, licencia y fecha verificadas en
   GitHub el 16-dic) y las 5 pruebas para aceptar una skill.
+- Nuevo `plan/DEPARTAMENTOS.md`: qué puestos reemplaza la oficina, por niveles, con costos por país; contabilidad, TI,
+  RR. HH. y legal quedan como módulos futuros en IDEAS.md.
