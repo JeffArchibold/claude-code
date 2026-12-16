@@ -1,7 +1,8 @@
 # Plan vivo: Floor24 (nombre de trabajo)
 
 > **Regla de foco.** El centro del proyecto es: oficina de agentes de IA para empresas, en inglés y español,
-> que compite con la de Jonathan; se entra con la Recepción 24/7 y se crece a la oficina completa.
+> con público propio y un buen servicio; se entra con la Recepción 24/7 y se crece a la oficina completa.
+> La idea nació de la de Jonathan, pero no se trata de competirle a él.
 > Toda idea nueva entra como **módulo** de esa oficina o va a `plan/IDEAS.md` (ideas en espera).
 > Nunca reemplaza el centro ni mueve las prioridades vigentes sin decisión de los dos socios.
 
@@ -16,14 +17,18 @@ los socios están en la raíz del repositorio (`Floor24-propuesta-socios-v3.pdf`
   `Floor24-contrapropuesta-socios.pdf`. Se cierra sobre la marcha, a más tardar antes de que Ricardo se traslade
   a Paraguay (mediados de abril de 2027). Ojo: los porcentajes van en los estatutos de la SAS (ver preguntas abiertas).
 
-## Competidor de referencia
+## Referencia que inspiró la idea (no es el objetivo competirle)
 "La Oficina Virtual" de Jonathan (Colombia, solo español): COP 50–60 M de instalación + 10–11 M/mes.
 7 agentes (desarrollo, diseño, ventas, WhatsApp, redes, YouTube, campañas). Su web de muestra para un cliente:
 cinteligroup.com (React + Vite + Tailwind, scroll animado, videos hechos con IA).
 
 ## Producto
 Asistentes de IA que hacen el trabajo de atención, ventas, redes, diseño, desarrollo web, pauta y video.
-Panel web + app + WhatsApp. El cliente aprueba lo importante. Complementos: oficina en pixel art, ciberseguridad.
+Panel web + app + WhatsApp. El cliente aprueba lo importante.
+**Arquitectura en `plan/ARQUITECTURA.md`:** plataforma compartida con cada cliente aislado (no un servidor por
+cliente), consumo de Claude con topes y ahorro por diseño, agentes que se autodiagnostican, autocorrigen,
+autoauditan y automejoran por niveles, y playbooks expertos de pauta para Meta, Google/YouTube y TikTok.
+Jeffrey instala y atiende solo la plataforma central; no opera clientes. Complementos: oficina en pixel art, ciberseguridad.
 Producto de entrada: **Recepción 24/7** (WhatsApp + web + seguimiento de clientes).
 Agentes de contenido: estratega, **director de guiones** (ganchos, guion por escena, texto de voz, instrucciones
 de imagen y subtítulos), productor de video, voz, editor, revisor de marca, publicador y analista.
@@ -120,7 +125,7 @@ Meta al mes 12: 15 clientes (~USD 72.000/mes recurrentes). Conservador: 7 client
 El calendario día a día está en `plan/GUIA-PASO-A-PASO.pdf`.
 
 ## Herramientas técnicas elegidas
-Agent SDK en un servidor por cliente; skills de diseño: taste-skill, ui-ux-pro-max, frontend-design (oficial),
+Plataforma compartida con cajas aisladas por cliente, agentes en Managed Agents de Anthropic (o contenedores propios con el Agent SDK si no sirve); skills de diseño: taste-skill, ui-ux-pro-max, frontend-design (oficial),
 Hallmark, Impeccable, emil-design-eng; memoria: claude-mem; ahorro de tokens: headroom; mapa de código: graphify;
 automejora de skills: one-skill-to-rule-them-all; video: Higgsfield o Wan en GPU alquilada; voz: Fish Audio.
 No usar: OmniRoute (modelos gratuitos de terceros) ni system_prompts_leaks.
@@ -129,7 +134,8 @@ No usar: OmniRoute (modelos gratuitos de terceros) ni system_prompts_leaks.
 - Si la negociación societaria se cierra después, ¿se constituye la SAS el 21-dic con porcentajes provisionales
   (cambiarlos luego exige traspaso de acciones y puede tener costo tributario) o se aplaza la SAS a enero?
 - ¿Cuál es exactamente «el modelo de Julián» para e-commerce?
-- ¿Anthropic permite incluir el consumo en nuestra tarifa con algún acuerdo?
+- ¿Anthropic permite incluir el consumo en nuestra tarifa con algún acuerdo? Preguntar también si cambia al usar la
+  API directa o Managed Agents en vez de Claude Code o el Agent SDK.
 - Tarifas exactas de WhatsApp por país (Meta cambió las de servicio en oct-2026).
 - Precio de SaleADS y si los términos de Holo y SaleADS prohíben usarlos para crear un producto competidor.
 - Costo real por demo agendada en Colombia y España (se mide en febrero).

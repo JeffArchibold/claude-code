@@ -15,3 +15,8 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
   Ricardo) como módulos del plan Pro, sin cambiar el orden del plan.
 - Redes se abren el 19-dic (antes 4-ene) por sugerencia de Ricardo.
 - Negociación societaria se cierra sobre la marcha, a más tardar antes del traslado de Ricardo (abril 2027).
+- Aclaración de Jeffrey: no se trata de competirle a Jonathan; su idea nos inspiró y buscamos público propio.
+  Se ajustaron la regla de foco, la sección de referencia y las instrucciones de los agentes nocturnos.
+- Nuevo `plan/ARQUITECTURA.md`: plataforma compartida con clientes aislados en vez de un servidor por cliente,
+  control de consumo de Claude, autocorrección por niveles, auditor independiente y playbooks de pauta.
+  Por qué: pedido de Jeffrey de sostener muchas empresas sin que él opere clientes.
