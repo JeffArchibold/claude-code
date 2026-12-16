@@ -19,6 +19,37 @@ Costo mensual de cada puesto, con prestaciones del empleador (los mismos datos d
 Equipo del plan Pro: Colombia **19,7 M/mes** frente a 6,5 M de la oficina · España **14.503 €** frente a 3.650 € ·
 EE. UU. **USD 35.677** frente a 9.000. El dueño se ahorra entre el 67% y el 75%, y la oficina trabaja 24/7.
 
+## Frente principal: el equipo de desarrollo de software
+Es uno de los frentes más fuertes de la oficina, porque escribir y revisar código es lo que mejor hace hoy la IA,
+y porque es el puesto más caro. Floor24 mismo es la prueba: lo construye un socio que no es programador, con IA.
+
+Costo mensual de un ingeniero/desarrollador de software, con prestaciones del empleador:
+| País | Salario base | Con prestaciones (al mes) | Fuente |
+|---|---|---|---|
+| Colombia | ~COP 5,1 M/mes promedio (junior 2,8–4,5 M; senior 5,8 M a más de 20 M) | **~7,7 M** (promedio) · ~12 M (senior de 8 M) | Indeed CO, Colombia Move, Michael Page vía Portafolio |
+| España | ~32.500 €/año promedio (senior ~62.000 €) | **~3.580 €** | Indeed ES, NettoCalc |
+| EE. UU. | USD 135.980/año (mediana, may-2025) | **~USD 14.730** | BLS |
+
+| Puesto | Qué hace la oficina | Qué queda para una persona |
+|---|---|---|
+| Desarrollador web y de tiendas | Webs, landings, tiendas, cambios, mantenimiento | — |
+| Desarrollador de aplicaciones | Apps web y móviles, paneles internos, portales de clientes | Aprobar el diseño y las funciones |
+| Desarrollador de integraciones (backend) | Conectar CRM, ERP, facturación electrónica, pasarelas de pago, WhatsApp, APIs | Dar los accesos |
+| Automatizaciones | Procesos repetitivos (reportes, órdenes, inventario, correos) | Decidir qué se automatiza |
+| Tester (QA) | Pruebas automáticas antes de cada entrega | — |
+| Soporte y mantenimiento | Corrige fallas, actualiza, vigila que todo esté en línea (con la autocorrección de la arquitectura) | — |
+
+Límites honestos:
+- Sistemas críticos o regulados (banca, salud, pagos a gran escala) necesitan que un humano responsable revise y
+  firme antes de salir a producción.
+- Sistemas viejos y enormes de empresas grandes: la oficina acelera al equipo interno, no lo reemplaza de un día
+  para otro.
+- El código es del cliente: queda en su propio repositorio, con pruebas y revisión de seguridad en cada entrega.
+
+Cómo venderlo:
+- **Pyme sin equipo técnico:** «Tienes tu equipo de desarrollo sin contratar a nadie».
+- **Empresa con equipo:** «Tu desarrollador senior, con la oficina, rinde como un equipo completo».
+
 ## Nivel 1: lo reemplaza casi del todo (el dueño solo aprueba)
 | Puesto | Qué hace la oficina | Qué queda para una persona |
 |---|---|---|

@@ -25,3 +25,5 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
   GitHub el 16-dic) y las 5 pruebas para aceptar una skill.
 - Nuevo `plan/DEPARTAMENTOS.md`: qué puestos reemplaza la oficina, por niveles, con costos por país; contabilidad, TI,
   RR. HH. y legal quedan como módulos futuros en IDEAS.md.
+- Desarrollo de software queda como frente principal en `plan/DEPARTAMENTOS.md`, con costos de un ingeniero
+  por país (Indeed CO/ES, BLS) y propuesta de paquete «Equipo de desarrollo» para decidir entre socios.

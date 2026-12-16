@@ -34,7 +34,9 @@ Agentes de contenido: estratega, **director de guiones** (ganchos, guion por esc
 de imagen y subtítulos), productor de video, voz, editor, revisor de marca, publicador y analista.
 
 ## Qué puestos reemplaza (detalle en `plan/DEPARTAMENTOS.md`)
-Casi del todo: atención, community manager, contenido, diseño, web, pauta, video corto y SEO. En buena parte:
+**Frente principal: desarrollo de software** (webs, apps, integraciones, automatizaciones, pruebas y mantenimiento);
+un ingeniero cuesta ~COP 7,7 M/mes con prestaciones en Colombia, ~3.580 € en España y ~USD 14.730 en EE. UU.
+Casi del todo además: atención, community manager, contenido, diseño, pauta, video corto y SEO. En buena parte:
 prospección (no el cierre de ventas grandes), asistente administrativo y reportes. Futuro (no se vende todavía):
 auxiliar contable (el contador público sigue firmando), tesorería, TI básico, apoyo de RR. HH. y legal.
 Regla: solo se vende como reemplazo lo que ya funciona.
@@ -139,6 +141,9 @@ automejora de skills: one-skill-to-rule-them-all; video: Higgsfield o Wan en GPU
 No usar: OmniRoute (modelos gratuitos de terceros) ni system_prompts_leaks.
 
 ## Preguntas abiertas
+- Propuesta para decidir entre socios: como el desarrollo es frente principal, ¿crear un paquete o complemento
+  «Equipo de desarrollo» con la misma fórmula (por ejemplo, 30% del costo de un ingeniero × ajuste de país:
+  ~COP 3 M/mes en Colombia, ~1.075 €/mes en España, ~USD 4.400/mes en EE. UU.)? No se cambian precios sin decisión.
 - Si la negociación societaria se cierra después, ¿se constituye la SAS el 21-dic con porcentajes provisionales
   (cambiarlos luego exige traspaso de acciones y puede tener costo tributario) o se aplaza la SAS a enero?
 - ¿Cuál es exactamente «el modelo de Julián» para e-commerce?
