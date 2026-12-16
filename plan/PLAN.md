@@ -1,5 +1,10 @@
 # Plan vivo: Floor24 (nombre de trabajo)
 
+> **Regla de foco.** El centro del proyecto es: oficina de agentes de IA para empresas, en inglés y español,
+> que compite con la de Jonathan; se entra con la Recepción 24/7 y se crece a la oficina completa.
+> Toda idea nueva entra como **módulo** de esa oficina o va a `plan/IDEAS.md` (ideas en espera).
+> Nunca reemplaza el centro ni mueve las prioridades vigentes sin decisión de los dos socios.
+
 Oficina de agentes de IA para empresas. Este archivo es el plan vigente. Lo actualiza a diario el
 reevaluador automático; cada cambio queda explicado en `plan/HISTORIAL.md`. Las versiones en PDF para
 los socios están en la raíz del repositorio (`Floor24-propuesta-socios-v3.pdf` es la última).
@@ -7,7 +12,9 @@ los socios están en la raíz del repositorio (`Floor24-propuesta-socios-v3.pdf`
 ## Socios
 - **Jeffrey Archibold**: socio técnico (producto, agentes, infraestructura, seguridad).
 - **Ricardo Beltrán**: socio financiero, administrativo y comercial (sociedad, contabilidad, contratos, ventas).
-- Pendiente de acordar: participación, aportes, reparto de utilidades, representante legal.
+- Negociación societaria: Ricardo propuso 60/40 (16-dic); hay una contrapropuesta en
+  `Floor24-contrapropuesta-socios.pdf`. Se cierra sobre la marcha, a más tardar antes de que Ricardo se traslade
+  a Paraguay (mediados de abril de 2027). Ojo: los porcentajes van en los estatutos de la SAS (ver preguntas abiertas).
 
 ## Competidor de referencia
 "La Oficina Virtual" de Jonathan (Colombia, solo español): COP 50–60 M de instalación + 10–11 M/mes.
@@ -21,9 +28,26 @@ Producto de entrada: **Recepción 24/7** (WhatsApp + web + seguimiento de client
 Agentes de contenido: estratega, **director de guiones** (ganchos, guion por escena, texto de voz, instrucciones
 de imagen y subtítulos), productor de video, voz, editor, revisor de marca, publicador y analista.
 
+## Clientes cero: los primeros usuarios somos nosotros
+Antes de vender, la oficina trabaja para negocios reales de los socios. Son plantillas (módulos) del plan Pro que
+luego se venden a clientes del mismo tipo; no son productos aparte.
+1. **E-commerce de Jeffrey → módulo «Motor e-commerce».** Evaluador de producto (ya existe una skill de validación
+   de productos) → constructor automático de landing page → generador de videos de anuncio (director de guiones) →
+   ejecutor de campañas (lo que copiemos de SaleADS) → Recepción 24/7 en WhatsApp para confirmar pedidos y atender.
+   Sigue el modelo de enseñanza «de Julián» que Jeffrey ya tiene (pendiente: documentar cuál es).
+2. **Ventas high-ticket de Ricardo → módulo «Motor de leads high-ticket».** Ricardo es closer de una firma que lleva
+   pacientes del exterior a clínicas dentales de Latinoamérica. Anuncios segmentados (aprendiendo de SaleADS) →
+   landing → agente de WhatsApp que califica (tratamiento, presupuesto, fechas, disposición a viajar) → agenda la
+   llamada de cierre con Ricardo → recordatorios y seguimiento. Cuidados: Meta limita la segmentación y los eventos
+   de conversión en temas de salud y por nivel de ingresos (verificar al montar); datos de salud son sensibles
+   (Ley 1581 en Colombia; consentimiento expreso); no prometer resultados médicos; aclarar con el empleador de
+   Ricardo si su firma sería cliente piloto pagado.
+Orden: no cambia el plan. Primero Recepción 24/7 (sirve a los dos motores); los motores se arman en S5–8 junto con
+la oficina completa, y sus resultados son nuestros primeros casos de venta.
+
 ## Marketing propio (detalle en `plan/MARKETING-PROPIO.md`)
 Somos nuestro primer cliente: los agentes hacen nuestro contenido y anuncios, y los anuncios llevan a WhatsApp,
-donde contesta nuestra Recepción 24/7. Holo (13-ene, 1 mes) y SaleADS (1-feb, 1 mes) se pagan para investigar
+donde contesta nuestra Recepción 24/7. Redes abiertas desde el 19-dic-2026 para crear expectativa (idea de Ricardo). Holo (13-ene, 1 mes) y SaleADS (1-feb, 1 mes) se pagan para investigar
 competencia, aprender sus reglas de pauta y copiar la idea de cada función (no su código, textos ni marca; leer
 antes sus términos). Un video diario en Instagram/TikTok/Shorts desde el 18-ene; inglés desde el 8-mar.
 Meta Ads: CO USD 10 + ES 15/día desde el 8-feb; + EE. UU. 30/día desde el 1-mar. TikTok Ads solo si el orgánico
@@ -102,6 +126,9 @@ automejora de skills: one-skill-to-rule-them-all; video: Higgsfield o Wan en GPU
 No usar: OmniRoute (modelos gratuitos de terceros) ni system_prompts_leaks.
 
 ## Preguntas abiertas
+- Si la negociación societaria se cierra después, ¿se constituye la SAS el 21-dic con porcentajes provisionales
+  (cambiarlos luego exige traspaso de acciones y puede tener costo tributario) o se aplaza la SAS a enero?
+- ¿Cuál es exactamente «el modelo de Julián» para e-commerce?
 - ¿Anthropic permite incluir el consumo en nuestra tarifa con algún acuerdo?
 - Tarifas exactas de WhatsApp por país (Meta cambió las de servicio en oct-2026).
 - Precio de SaleADS y si los términos de Holo y SaleADS prohíben usarlos para crear un producto competidor.

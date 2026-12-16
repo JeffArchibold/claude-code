@@ -9,3 +9,9 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
   Por qué: pedido de Jeffrey. Fuentes: Enrich Labs (Holo), Higgsfield, WordStream 2026, ayuda de TikTok Ads.
 - Higgsfield pasa del 8-feb al 18-ene porque el contenido diario empieza ese día.
 - Fondo de arranque sugerido sube a USD 7.000–9.000 por la pauta.
+- Regla de foco al inicio del plan y nuevo `plan/IDEAS.md` (ideas en espera). Por qué: pedido de Jeffrey de no
+  perder el contexto completo cuando aparecen ideas nuevas.
+- Nueva sección «Clientes cero»: motor e-commerce (negocio de Jeffrey) y motor de leads high-ticket (trabajo de
+  Ricardo) como módulos del plan Pro, sin cambiar el orden del plan.
+- Redes se abren el 19-dic (antes 4-ene) por sugerencia de Ricardo.
+- Negociación societaria se cierra sobre la marcha, a más tardar antes del traslado de Ricardo (abril 2027).
