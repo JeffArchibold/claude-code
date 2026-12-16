@@ -27,3 +27,4 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
   RR. HH. y legal quedan como módulos futuros en IDEAS.md.
 - Desarrollo de software queda como frente principal en `plan/DEPARTAMENTOS.md`, con costos de un ingeniero
   por país (Indeed CO/ES, BLS) y propuesta de paquete «Equipo de desarrollo» para decidir entre socios.
+- `plan/DEPARTAMENTOS.md`: mapa completo de 22 departamentos empresariales con cobertura y estado (hoy/después).

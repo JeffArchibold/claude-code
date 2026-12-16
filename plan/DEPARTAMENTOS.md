@@ -3,6 +3,40 @@
 Versión del 16-dic-2026. Regla: **solo se vende como reemplazo lo que ya está construido y funcionando.** Lo demás
 se anuncia como «próximamente». Prometer un puesto que no entregamos es publicidad engañosa y nos quema con el cliente.
 
+## MAPA COMPLETO: TODOS LOS DEPARTAMENTOS DE UNA EMPRESA
+Cobertura: **Alta** = la oficina hace casi todo y el dueño aprueba · **Media** = hace buena parte; una persona
+decide o firma · **Baja** = solo apoyo. Estado: **Hoy** = entra en el plan de 12 semanas · **Después** = módulo
+futuro (no se vende todavía).
+
+| # | Departamento | Cargos que cubre | Cobertura | Lo que queda para una persona | Estado |
+|---|---|---|---|---|---|
+| 1 | TECNOLOGÍA Y DESARROLLO | Ingeniero de software, desarrollador web y de apps, integraciones, automatizaciones, tester (QA), soporte y mantenimiento de sistemas | Alta | Firmar lo crítico o regulado | Hoy |
+| 2 | MERCADEO | Community manager, creador de contenido, copywriter, diseñador gráfico, editor de video, SEO, email marketing, gestor de marca | Alta | Aprobar el lote y la marca | Hoy |
+| 3 | PAUTA DIGITAL | Trafficker de Meta, Google/YouTube y TikTok, analista de campañas | Alta | Aprobar el gasto | Hoy |
+| 4 | SERVICIO AL CLIENTE | Recepcionista, agente de WhatsApp/chat/redes, posventa, PQRS, encuestas de satisfacción | Alta | Casos delicados | Hoy |
+| 5 | COMERCIAL / VENTAS | Prospección (SDR), seguimiento, cotizaciones, CRM, agendamiento | Media-Alta | **Cerrar ventas grandes** (closer) | Hoy |
+| 6 | SECRETARÍA Y ASISTENCIA GERENCIAL | Agenda, correos, actas, recordatorios, documentos, viajes | Alta | Trámites presenciales | Hoy (parte) / Después |
+| 7 | INTELIGENCIA DE NEGOCIO Y DATOS | Analista de datos, reportes, tableros, investigación de mercado y competencia | Alta | Decidir con esos datos | Hoy (reportes) / Después |
+| 8 | COMUNICACIONES Y RELACIONES PÚBLICAS | Comunicados, boletines, comunicación interna, manejo de reputación | Media-Alta | Voceros y crisis | Después |
+| 9 | TRADUCCIÓN Y LOCALIZACIÓN | Traductor, adaptación a cada país | Alta | Textos legales oficiales | Hoy (español-inglés) |
+| 10 | CIBERSEGURIDAD | Monitoreo, revisión de código, alertas, pruebas de intrusión **autorizadas** | Media | Respuesta a incidentes graves | Hoy (complemento S10–11) |
+| 11 | SOPORTE DE TI | Mesa de ayuda, cuentas, correos, copias de seguridad, licencias | Media | Equipos físicos y redes | Después |
+| 12 | CONTABILIDAD | Auxiliar contable: causación, conciliaciones, clasificación de gastos, cierres | Media | **El contador público firma** estados y declaraciones; revisor fiscal | Después |
+| 13 | FACTURACIÓN Y CARTERA | Facturación electrónica, cobranza, recordatorios de pago, conciliación de pagos | Alta | Negociar deudas difíciles | Después |
+| 14 | FINANZAS Y TESORERÍA | Flujo de caja, presupuesto, proyecciones, pagos programados | Media | Decidir créditos, inversiones y bancos | Después |
+| 15 | COMPRAS Y PROVEEDORES | Cotizar, comparar, órdenes de compra, seguimiento | Media-Alta | Negociar y aprobar | Después |
+| 16 | LOGÍSTICA E INVENTARIO | Control de inventario, alertas de reposición, seguimiento de envíos, atención de novedades | Media | Bodega y despacho físico | Después |
+| 17 | RECURSOS HUMANOS | Vacantes, filtro de hojas de vida, agendar entrevistas, inducción, capacitación, liquidar nómina (nómina electrónica) | Media | Decidir contratar o despedir; clima laboral; firma de la nómina | Después |
+| 18 | JURÍDICO Y CUMPLIMIENTO | Borradores de contratos, políticas de privacidad y datos (Ley 1581), revisión de documentos, vencimientos | Media-Baja | **El abogado revisa y firma** | Después |
+| 19 | PROYECTOS Y OPERACIONES | Gerente de proyectos (PMO): planes, tareas, seguimiento, informes de avance | Media-Alta | Dirigir a las personas | Después |
+| 20 | PRODUCTO E INNOVACIÓN | Investigación de usuarios, prototipos, pruebas de concepto | Media | Visión del producto | Después |
+| 21 | CALIDAD | Auditoría de procesos, listas de chequeo, documentación ISO | Media | Auditor certificado | Después |
+| 22 | GERENCIA / DIRECCIÓN | Informes ejecutivos, análisis, preparación de juntas | Baja | **Decide el dueño**; la oficina no reemplaza al gerente, le trabaja | — |
+
+**En resumen:** hoy la oficina cubre 10 de los 22 departamentos (del 1 al 7, el 9, el 10 y reportes del 7); los
+demás son la hoja de ruta para crecer. Ningún departamento de la lista «Después» se vende como reemplazo hasta que
+funcione.
+
 ## Lo que el dueño piensa primero: cuánto se ahorra
 Costo mensual de cada puesto, con prestaciones del empleador (los mismos datos de la fórmula de precios):
 
