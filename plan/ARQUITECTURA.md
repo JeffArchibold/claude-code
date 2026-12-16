@@ -42,6 +42,7 @@ actualizar, vigilar y reparar a mano: justo el trabajo que Jeffrey no quiere hac
     programadas. Está en beta, cobra tiempo de sesión además de tokens y guarda historial hasta que se borra.
   - **B. Contenedores propios** con el Agent SDK, en un clúster administrado (Hetzner, DigitalOcean o Cloud Run).
     Más control, más operación.
+  - **Decidido:** todo sobre la API directa de Anthropic, con la clave de API de cada cliente conectada a su oficina.
   - Recomendación: prototipo de la Recepción 24/7 en **A**; si algo de A no sirve (beta, datos de salud, costo),
     pasar a **B**. La plataforma central no cambia en ningún caso.
 - **Capacidad de diseño:** 500 clientes × 15.000 conversaciones/mes sin rediseñar. Los mensajes de WhatsApp entran

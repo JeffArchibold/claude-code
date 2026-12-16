@@ -59,7 +59,8 @@ Meta Ads: CO USD 10 + ES 15/día desde el 8-feb; + EE. UU. 30/día desde el 1-ma
 funciona (mínimo ≈ USD 1.500/mes). Presupuesto ene–mar: recomendado ≈ USD 2.500, mínimo ≈ USD 1.450.
 
 ## Reglas que no se negocian
-1. Anthropic: para productos se usan claves de API bajo Términos Comerciales; nunca suscripciones Pro/Max
+1. Anthropic: **decidido (16-dic): la oficina se construye sobre la API directa de Anthropic**, y cada cliente conecta
+   su propia clave de API, que gasta sus propios tokens. Nunca cuentas de Claude Code por usuario ni suscripciones Pro/Max
    para atender clientes. Si el producto corre Claude Code o el Agent SDK, cada cliente paga su consumo con su
    propia cuenta de Anthropic (no revendemos ni intermediamos consumo). Pendiente: confirmar con ventas de Anthropic
    si existe una vía para incluir el consumo en nuestra tarifa.
@@ -125,6 +126,7 @@ Meta al mes 12: 15 clientes (~USD 72.000/mes recurrentes). Conservador: 7 client
 El calendario día a día está en `plan/GUIA-PASO-A-PASO.pdf`.
 
 ## Herramientas técnicas elegidas
+Catálogo completo, con estrellas, licencias y decisión por agente: `plan/SKILLS.md`.
 Plataforma compartida con cajas aisladas por cliente, agentes en Managed Agents de Anthropic (o contenedores propios con el Agent SDK si no sirve); skills de diseño: taste-skill, ui-ux-pro-max, frontend-design (oficial),
 Hallmark, Impeccable, emil-design-eng; memoria: claude-mem; ahorro de tokens: headroom; mapa de código: graphify;
 automejora de skills: one-skill-to-rule-them-all; video: Higgsfield o Wan en GPU alquilada; voz: Fish Audio.

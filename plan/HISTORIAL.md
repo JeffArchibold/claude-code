@@ -20,3 +20,6 @@ Cada entrada: fecha, qué cambió en `plan/PLAN.md`, por qué y con qué fuente.
 - Nuevo `plan/ARQUITECTURA.md`: plataforma compartida con clientes aislados en vez de un servidor por cliente,
   control de consumo de Claude, autocorrección por niveles, auditor independiente y playbooks de pauta.
   Por qué: pedido de Jeffrey de sostener muchas empresas sin que él opere clientes.
+- Decisión de Jeffrey: la oficina va sobre la API directa de Anthropic; cada cliente conecta su clave y gasta sus
+  tokens. Nuevo `plan/SKILLS.md` con el catálogo de skills por agente (estrellas, licencia y fecha verificadas en
+  GitHub el 16-dic) y las 5 pruebas para aceptar una skill.
